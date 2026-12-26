@@ -2,6 +2,14 @@
 
 # تغییرات
 
+## 3.0.2
+
+### Changed
+- The npm publish workflow now runs on Node 26, with `actions/checkout@v7` and `actions/setup-node@v7`. The package code, data and `engines` (`>=16`) are unchanged.
+
+### Fixed
+- The workflow's test job would fail on Node 20, which cannot expand the quoted `test/*.test.js` pattern used by `npm test`.
+
 ## 3.0.1
 
 این نسخه ۲۱ غلط املایی را در داده ۱۴۰۴ اصلاح می‌کند. هیچ شناسه (`Id`) و هیچ کد تغییر نکرده است.
